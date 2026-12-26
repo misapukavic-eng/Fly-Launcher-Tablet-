@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+    <linearGradient id="shineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Фон: скруглённый квадрат -->
+  <rect x="16" y="16" width="480" height="480" rx="112" ry="112" fill="url(#bgGrad)" filter="url(#softShadow)"/>
+
+  <!-- Блик сверху -->
+  <rect x="16" y="16" width="480" height="240" rx="112" ry="112" fill="url(#shineGrad)"/>
+
+  <!-- Мягкое свечение в центре -->
+  <circle cx="256" cy="256" r="200" fill="url(#glowGrad)"/>
+
+  <!-- Буква F (стилизованная) -->
+  <g transform="translate(256 256)">
+    <!-- Вертикальная стойка -->
+    <rect x="-120" y="-140" width="56" height="280" rx="28" fill="#ffffff"/>
+    <!-- Верхняя перекладина -->
+    <rect x="-120" y="-140" width="220" height="56" rx="28" fill="#ffffff"/>
+    <!-- Средняя перекладина -->
+    <rect x="-120" y="-20" width="160" height="56" rx="28" fill="#ffffff"/>
+  </g>
+
+  <!-- Маленькая точка-акцент (как .dot в brand) -->
+  <circle cx="392" cy="120" r="20" fill="#ffffff" opacity="0.9"/>
+  <circle cx="392" cy="120" r="34" fill="#ffffff" opacity="0.2"/>
+
+  <!-- Тонкая внутренняя рамка (стеклянный эффект) -->
+  <rect x="16" y="16" width="480" height="480" rx="112" ry="112"
+        fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+</svg>
